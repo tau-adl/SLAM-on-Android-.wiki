@@ -1,4 +1,4 @@
-SW Development environment:
-Google NDK
-Eclipse IDE
+**SW Development environment:**
+* Google NDK
+* Eclipse IDE
  
